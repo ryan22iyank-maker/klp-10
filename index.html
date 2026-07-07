@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopZone - Toko Online</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f5f5;
+}
+
+header{
+background:#1e3a8a;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+margin-left:25px;
+transition:.3s;
+}
+
+nav a:hover{
+color:gold;
+}
+
+.hero{
+height:80vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url("https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.hero h1{
+font-size:55px;
+}
+
+.hero p{
+margin:20px 0;
+font-size:20px;
+}
+
+.hero button{
+padding:14px 35px;
+background:#ff9800;
+border:none;
+color:white;
+font-size:18px;
+border-radius:30px;
+cursor:pointer;
+}
+
+.hero button:hover{
+background:#e68900;
+}
+
+.title{
+text-align:center;
+margin:50px 0 20px;
+font-size:35px;
+color:#222;
+}
+
+.products{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:30px;
+padding:30px 8%;
+
+}
+
+.card{
+
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+transition:.3s;
+
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.card-body{
+padding:20px;
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+.price{
+font-size:24px;
+color:#1e3a8a;
+font-weight:bold;
+margin:10px 0;
+}
+
+.rating{
+color:orange;
+margin-bottom:15px;
+}
+
+.card button{
+width:100%;
+padding:12px;
+background:#1e3a8a;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+.card button:hover{
+background:#2748b5;
+}
+
+footer{
+margin-top:60px;
+background:#111827;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:36px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">🛒 ShopZone</div>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#">Produk</a>
+<a href="#">Kategori</a>
+<a href="#">Promo</a>
+<a href="#">Kontak</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>Belanja Mudah & Aman</h1>
+
+<p>Temukan produk terbaik dengan harga terbaik.</p>
+
+<button>Lihat Produk</button>
+
+</div>
+
+</section>
+
+<h2 class="title">Produk Terlaris</h2>
+
+<section class="products">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80">
+
+<div class="card-body">
+
+<h3>Sepatu Sneakers</h3>
+
+<p>Nyaman dipakai setiap hari.</p>
+
+<div class="price">Rp499.000</div>
+
+<div class="rating">⭐⭐⭐⭐⭐</div>
+
+<button onclick="beli('Sepatu Sneakers')">Tambah ke Keranjang</button>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80">
+
+<div class="card-body">
+
+<h3>Smart Watch</h3>
+
+<p>Jam tangan pintar terbaru.</p>
+
+<div class="price">Rp899.000</div>
+
+<div class="rating">⭐⭐⭐⭐⭐</div>
+
+<button onclick="beli('Smart Watch')">Tambah ke Keranjang</button>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=600&q=80">
+
+<div class="card-body">
+
+<h3>Smartphone</h3>
+
+<p>Kamera jernih dan performa cepat.</p>
+
+<div class="price">Rp3.499.000</div>
+
+<div class="rating">⭐⭐⭐⭐☆</div>
+
+<button onclick="beli('Smartphone')">Tambah ke Keranjang</button>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80">
+
+<div class="card-body">
+
+<h3>Headphone</h3>
+
+<p>Suara jernih dengan bass mantap.</p>
+
+<div class="price">Rp650.000</div>
+
+<div class="rating">⭐⭐⭐⭐⭐</div>
+
+<button onclick="beli('Headphone')">Tambah ke Keranjang</button>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>ShopZone</h3>
+
+<p>Website E-Commerce Modern © 2026</p>
+
+</footer>
+
+<script>
+
+function beli(produk){
+
+alert(produk + " berhasil ditambahkan ke keranjang!");
+
+}
+
+</script>
+
+</body>
+
+</html>
